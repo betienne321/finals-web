@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeFit Gym | BeFit Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">BeFit <span>Gym</span></a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">About Us</a>
+        <a class="nav-link" href="register.html">Membership</a>
+        <a class="nav-link active" href="creative.html">BeFit Lab</a>
+      </nav>
+
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>BeFit Lab</h1>
+      <p class="lead">
+        This page shows a JavaScript interactive feature: a Workout Generator + a Goal Tracker.
+        It uses arrays, loops, functions, DOM updates, and event handling.
+      </p>
+
+      <div class="grid-2">
+        <section class="card">
+          <h2>Workout of the Day</h2>
+          <p class="small">Click generate to build a random workout plan.</p>
+
+          <div class="workout-box" id="workoutBox">
+            <p class="muted">Your workout will appear here.</p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" id="generateWorkoutBtn" type="button">Generate Workout</button>
+            <button class="btn btn-outline" id="clearWorkoutBtn" type="button">Clear</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Weekly Goal Tracker</h2>
+          <p class="small">Set a goal and track how many workouts you completed this week.</p>
+
+          <div class="field">
+            <label for="goalTarget">Weekly Goal (1–14)</label>
+            <input id="goalTarget" type="number" placeholder="5" />
+            <small class="error" id="errGoal"></small>
+          </div>
+
+          <div class="field">
+            <label for="goalDone">Workouts Completed</label>
+            <input id="goalDone" type="number" placeholder="0" />
+          </div>
+
+          <div class="progress-wrap" aria-label="Progress bar">
+            <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+          </div>
+
+          <p class="notice" id="progressText" aria-live="polite">
+            Set a goal to begin tracking.
+          </p>
+
+          <div class="form-actions">
+            <button class="btn" id="updateProgressBtn" type="button">Update Progress</button>
+            <button class="btn btn-outline" id="resetProgressBtn" type="button">Reset</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> BeFit Gym • Fictional project site</p>
+      <p class="small">Made with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>

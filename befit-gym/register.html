@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeFit Gym | Membership Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">BeFit <span>Gym</span></a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">About Us</a>
+        <a class="nav-link active" href="register.html">Membership</a>
+        <a class="nav-link" href="creative.html">BeFit Lab</a>
+      </nav>
+
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Membership Registration</h1>
+      <p class="lead">Complete this form to join BeFit Gym. All fields are required.</p>
+
+      <div class="grid-2 form-layout">
+        <form id="registrationForm" class="card form" novalidate>
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="First and Last" />
+            <small class="error" id="errFullName"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" />
+            <small class="error" id="errEmail"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="123-456-7890" />
+            <small class="error" id="errPhone"></small>
+          </div>
+
+          <div class="field">
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" placeholder="18" />
+            <small class="error" id="errAge"></small>
+          </div>
+
+          <div class="field">
+            <label for="membershipType">Membership Type</label>
+            <select id="membershipType" name="membershipType"></select>
+            <small class="error" id="errMembershipType"></small>
+          </div>
+
+          <div class="field">
+            <label for="goals">Fitness Goals</label>
+            <textarea id="goals" name="goals" rows="4" placeholder="Example: Lose weight, build muscle, improve stamina..."></textarea>
+            <small class="error" id="errGoals"></small>
+          </div>
+
+          <!-- Two additional fields -->
+          <div class="field">
+            <label for="startDate">Preferred Start Date</label>
+            <input id="startDate" name="startDate" type="date" />
+            <small class="error" id="errStartDate"></small>
+          </div>
+
+          <div class="field">
+            <label for="experience">Fitness Experience Level</label>
+            <select id="experience" name="experience">
+              <option value="">Select one</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+            <small class="error" id="errExperience"></small>
+          </div>
+
+          <div class="field checkbox-field">
+            <label>
+              <input id="agree" name="agree" type="checkbox" />
+              I agree to BeFit Gym policies.
+            </label>
+            <small class="error" id="errAgree"></small>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Submit Registration</button>
+            <button class="btn btn-outline" type="reset" id="resetBtn">Reset</button>
+          </div>
+        </form>
+
+        <aside class="card">
+          <h2>What you get at BeFit</h2>
+          <ul class="list">
+            <li>Workout guidance for your goals</li>
+            <li>Access to equipment + classes</li>
+            <li>Friendly community and support</li>
+          </ul>
+
+          <div class="notice" id="formStatus" aria-live="polite">
+            <strong>Status:</strong> Waiting for submission…
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> BeFit Gym • Fictional project site</p>
+      <p class="small">Made with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
